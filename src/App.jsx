@@ -31,7 +31,7 @@ function App() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-purple-800 flex justify-center items-center">
+    <div className="w-full min-h-screen bg-green-800 flex justify-center items-center">
       <div className="w-md p-4 space-y-3">
         {/* form */}
         <div className="bg-white p-5 rounded-md shadow-md">
@@ -48,7 +48,7 @@ function App() {
                 name="username"
                 onChange={handleChange}
                 value={form.username}
-                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-purple-800"
+                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-green-800"
               />
             </div>
             {/* date of birth */}
@@ -61,7 +61,7 @@ function App() {
                 name="dob"
                 onChange={handleChange}
                 value={form.dob}
-                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-purple-800"
+                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-green-800"
               />
             </div>
             {/* password */}
@@ -76,7 +76,7 @@ function App() {
                 name="password"
                 onChange={handleChange}
                 value={form.password}
-                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-purple-800"
+                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-green-800"
               />
             </div>
             {/* place of birth */}
@@ -88,7 +88,7 @@ function App() {
                 value={form.pob}
                 name="pob"
                 onChange={handleChange}
-                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-purple-800"
+                className="py-1.5 px-2 rounded-sm w-full border border-gray-400 focus:outline-none focus:ring-1 ring-green-800"
               >
                 <option value="">Choose</option>
                 <option value="PhnomPenh">PhnomPenh</option>
@@ -110,8 +110,8 @@ function App() {
 
               <button
                 type="submit"
-                className="w-1/2 px-6 py-2 text-white bg-purple-700
-               hover:bg-purple-800 transition-colors duration-300  cursor-pointer"
+                className="w-1/2 px-6 py-2 text-white bg-green-700
+               hover:bg-green-800 transition-colors duration-300  cursor-pointer"
               >
                 Submit
               </button>
@@ -120,12 +120,12 @@ function App() {
         </div>
         {/* result */}
         {isSubmit && (
-          <div className="overflow-hidden rounded-xl border border-purple-100 bg-white shadow-lg shadow-purple-950/10">
-            <div className="bg-purple-50 px-5 py-4">
-              <h3 className="text-lg font-bold text-purple-900">
+          <div className="overflow-hidden rounded-xl border border-green-100 bg-white shadow-lg shadow-green-950/10">
+            <div className="bg-green-50 px-5 py-4">
+              <h3 className="text-lg font-bold text-green-900">
                 Registration details
               </h3>
-              <p className="mt-1 text-sm text-purple-700">
+              <p className="mt-1 text-sm text-green-700">
                 Your submitted information
               </p>
             </div>
